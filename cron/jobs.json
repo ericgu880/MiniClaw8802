@@ -7,7 +7,7 @@
       "description": "每晚安全巡检 - SlowMist v2.7",
       "enabled": true,
       "createdAtMs": 1773082800000,
-      "updatedAtMs": 1796324400523,
+      "updatedAtMs": 1796497200553,
       "schedule": {
         "kind": "cron",
         "expr": "0 3 * * *",
@@ -27,13 +27,13 @@
         "to": "8369187343"
       },
       "state": {
-        "nextRunAtMs": 1796410800000,
-        "lastRunAtMs": 1796324400020,
+        "nextRunAtMs": 1796583600000,
+        "lastRunAtMs": 1796497200036,
         "lastRunStatus": "error",
         "lastStatus": "error",
-        "lastDurationMs": 503,
+        "lastDurationMs": 517,
         "lastDeliveryStatus": "not-delivered",
-        "consecutiveErrors": 155,
+        "consecutiveErrors": 157,
         "lastDelivered": false,
         "lastDeliveryError": "HTTP 401: invalid access token or token expired",
         "lastError": "HTTP 401: invalid access token or token expired"
