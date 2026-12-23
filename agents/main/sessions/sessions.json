@@ -805,8 +805,8 @@
     "cacheWrite": 0
   },
   "agent:main:cron:nightly-security-audit-v27": {
-    "sessionId": "8a46c78b-326e-4a1a-8d03-95d8eb177ef5",
-    "updatedAt": 1797966000052,
+    "sessionId": "115c2c24-3d34-46ed-81c8-17e15576c720",
+    "updatedAt": 1798052400045,
     "systemSent": true,
     "label": "Cron: nightly-security-audit",
     "skillsSnapshot": {
@@ -1006,9 +1006,9 @@
     "cacheRead": 7296,
     "cacheWrite": 0
   },
-  "agent:main:cron:nightly-security-audit-v27:run:8a46c78b-326e-4a1a-8d03-95d8eb177ef5": {
-    "sessionId": "8a46c78b-326e-4a1a-8d03-95d8eb177ef5",
-    "updatedAt": 1797966000052,
+  "agent:main:cron:nightly-security-audit-v27:run:115c2c24-3d34-46ed-81c8-17e15576c720": {
+    "sessionId": "115c2c24-3d34-46ed-81c8-17e15576c720",
+    "updatedAt": 1798052400045,
     "systemSent": true,
     "label": "Cron: nightly-security-audit",
     "skillsSnapshot": {
